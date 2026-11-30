@@ -69,7 +69,7 @@ Both models were simulated in MATLAB (`ode45`, 4.0 s duration) under a **5 cm st
 * **Engineering Interpretation:** Upon encountering the 5 cm step disturbance at $t = 0.5\text{ s}$, the passive system exhibits pronounced underdamped oscillation (2.56 cm overshoot) before settling. The Skyhook controller engages $c_{\max}$ during upward body excursion to arrest overshoot immediately, while switching to $c_{\min}$ during initial wheel impact to reduce peak vertical cabin acceleration.
 
 ### Figure 2: Laplace Frequency-Domain Response (Bode Magnitude Plot)
-![Laplace Bode Plot](Figure_2_Bode_Plot.png.png)
+![Laplace Bode Plot](Figure%20_2_Bode_Plot.png.png)
 * **Engineering Interpretation:** The Bode magnitude diagram highlights two characteristic modes: the **sprung-mass bounce mode** near $\omega \approx 8\text{ rad/s}$ ($\approx 1.2\text{ Hz}$) and the **unsprung wheel-hop mode** near $\omega \approx 70\text{ rad/s}$ ($\approx 11\text{ Hz}$). High damping ($c_{\max}$) attenuates the primary body resonance peak, whereas low damping ($c_{\min}$) minimizes vibration transmissibility in the mid-frequency isolation band (20–50 rad/s).
 
 ---
